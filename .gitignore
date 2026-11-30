@@ -1,0 +1,28 @@
+# Ambientes virtuais e dependências
+.venv/
+.env
+
+# Cache e bytecode Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build / empacotamento (hatchling / uv)
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Banco de dados local SQLite
+banco.db
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Testes e cobertura
+.pytest_cache/
+.coverage
+htmlcov/
